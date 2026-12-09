@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there, I'm Wenhao Chen 👋
 
-<!--
-**wenhao123go/wenhao123go** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Coding Researcher · Software Engineer**
 
-Here are some ideas to get you started:
+- 🔭 Currently a Research Assistant @ HKUST(GZ), DSA.
+- 🎓 M.Sc. in Biomedical Informatics @ NUS.
+- 🎓 B.Eng. in Software Engineering @ YZU.
+- 🌱 Research interests: Coding Agents, Agentic Software Engineering, and Runtime Decision Making.
+- 💻 Open-source contributor to [Mapsui](https://github.com/Mapsui/Mapsui) ([PR #2147](https://github.com/Mapsui/Mapsui/pull/2147)).
+- ⚡ Fun fact: My friends at NUS dubbed me the "Human Google".
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+*Building elegant programs and leaving footnotes to life through code.*
